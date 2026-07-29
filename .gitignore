@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+vendor/
+dist/
+.DS_Store
+.env
+.nuxt/
+.output/
+.astro/
+.angular/
+__pycache__/
+*.pyc
+db.sqlite3

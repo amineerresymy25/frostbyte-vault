@@ -1,0 +1,11 @@
+{
+  "project": "Frostbyte Vault",
+  "slug": "frostbyte-vault",
+  "ok": true,
+  "items": [
+    {
+      "id": 1,
+      "label": "Frostbyte Vault"
+    }
+  ]
+}
